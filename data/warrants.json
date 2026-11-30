@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 04:52",
+  "updated": "2026-12-01 05:59",
   "items": {
     "1420": {
       "name": "サンヨーホームズ株式会社",
@@ -191,31 +191,30 @@
     },
     "4582": {
       "name": "シンバイオ製薬株式会社",
-      "holder": "ＣＡＮＴＯＲ　ＦＩＴＺＧＥＲＡＬＤ　ＥＵＲＯＰＥ",
+      "holder": "Ｅｖｏ　Ｆｕｎｄ",
       "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
-      "date": "2026-11-09",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261109/140120261109569483/",
+      "date": "2026-11-30",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588851/",
       "kai": 70,
-      "exercised": 56000,
+      "exercised": 64900,
       "total": 480000,
-      "exercised_pct": 11.7,
-      "unexercised": 328460,
+      "exercised_pct": 13.5,
+      "unexercised": 272460,
       "outstanding": 87378960
     },
     "4591": {
       "name": "株式会社リボミック",
       "holder": "Ｅｖｏ　Ｆｕｎｄ",
-      "title": "第三者割当により発行された第19回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-11-02",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261102/140120261102562291/",
+      "title": "第三者割当により発行された第19回新株予約権（行使価額修正条項付）の大量行使及び月間行使状況に関するお知らせ",
+      "date": "2026-11-30",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588991/",
       "kai": 19,
-      "kofu": 250000,
-      "exercised": 2500,
+      "exercised": 12000,
       "total": 110000,
-      "exercised_pct": 2.3,
+      "exercised_pct": 10.9,
       "unexercised": 82500,
       "unexercised_shares": 8250000,
-      "outstanding": 56832640
+      "outstanding": 57082640
     },
     "4598": {
       "name": "Ｄｅｌｔａ－Ｆｌｙ　Ｐｈａｒｍａ株式会社",
@@ -476,17 +475,17 @@
     },
     "281A": {
       "name": "インフォメティス株式会社",
-      "holder": "ゴーディアン・キャピタル・シンガポール・プライベート・リミテッド",
-      "title": "第三者割当によるインフォメティス株式会社 第10回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-11-02",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261102/140120261102562783/",
+      "holder": "岡三証券株式会社",
+      "title": "第三者割当によるインフォメティス株式会社第10回新株予約権（行使価額修正条項付）の大量行使並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+      "date": "2026-11-30",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588863/",
       "kai": 10,
-      "kofu": 48000,
-      "exercised": 480,
-      "exercised_pct": 3.43,
-      "unexercised": 11890,
-      "unexercised_shares": 1189000,
-      "outstanding": 6150357
+      "kofu": 301000,
+      "exercised": 3010,
+      "exercised_pct": 21.5,
+      "unexercised": 8880,
+      "unexercised_shares": 888000,
+      "outstanding": 6198357
     },
     "290A": {
       "name": "株式会社Synspective",
@@ -1615,6 +1614,15 @@
       "title": "行使価額修正条項付新株予約権の大量行使、行使完了及び月間行使状況に関するお知らせ",
       "date": "2025-09-08",
       "pdf": "https://kabutan.jp/disclosures/pdf/20250908/140120250908554573/"
+    },
+    "6573": {
+      "name": "CRAVIA株式会社",
+      "holder": "Ｅｖｏ　Ｆｕｎｄ",
+      "title": "第三者割当より発行された第14回新株予約権の行使完了に関するお知らせ",
+      "date": "2026-11-20",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261120/140120261120584299/",
+      "kai": 14,
+      "outstanding": 83685080
     }
   }
 }
