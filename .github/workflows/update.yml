@@ -41,6 +41,35 @@ jobs:
       - name: Install dependencies
         run: pip install requests pypdf
 
+      # ①-a 前営業日データが欠損している場合のバックフィル
+      #    GitHub cronが丸1日スキップしても翌日のランで自動回収できる
+      - name: Backfill previous business day if missing
+        if: ${{ github.event.inputs.target_date == '' || github.event.inputs.target_date == null }}
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: |
+          python - << 'PYEOF'
+          import os, subprocess
+          from datetime import date, timedelta
+
+          today = date.today()
+          prev = today - timedelta(days=1)
+          while prev.weekday() >= 5:   # 土日はスキップ
+              prev -= timedelta(days=1)
+          if prev == today:            # 今日が月曜の場合は金曜日になる
+              pass
+
+          prev_str = prev.isoformat()
+          data_file = f"data/{prev_str}.json"
+          if not os.path.exists(data_file):
+              print(f"[BACKFILL] {prev_str} のデータが欠損 → 取得します")
+              env = {**os.environ, "TARGET_DATE": prev_str}
+              result = subprocess.run(["python", "scripts/fetch.py"], env=env)
+              print(f"[BACKFILL] 完了 (exit={result.returncode})")
+          else:
+              print(f"[BACKFILL] {prev_str} は存在 → スキップ")
+          PYEOF
+
       # ① 大量保有データ取得（最優先・速い）
       - name: Run fetch
         env:
