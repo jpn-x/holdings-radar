@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-01",
+  "new": [
+    {
+      "docId": "S100ZB23",
+      "sec": "3796",
+      "name": "株式会社いい生活",
+      "filer": "ＪＣＯＭ株式会社",
+      "ratio": 15.0,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZKKQ",
+      "sec": "8876",
+      "name": "株式会社リログループ",
+      "filer": "ダルトン　インベストメンツ　インク",
+      "ratio": 5.05,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZKZB",
+      "sec": "4628",
+      "name": "エスケー化研株式会社",
+      "filer": "Ｙｏｒｋ　ＧＰ　Ｌｔｄ．",
+      "ratio": 5.16,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZL3O",
+      "sec": "2780",
+      "name": "株式会社コメ兵ホールディングス",
+      "filer": "日本バリュー・インベスターズ株式会社",
+      "ratio": 5.19,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZL3S",
+      "sec": "6677",
+      "name": "株式会社エスケーエレクトロニクス",
+      "filer": "日本バリュー・インベスターズ株式会社",
+      "ratio": 5.42,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZJUM",
+      "sec": "6644",
+      "name": "大崎電気工業株式会社",
+      "filer": "ＭＭ　Ｉｎｖｅｓｔｍｅｎｔｓ株式会社",
+      "ratio": 5.01,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZJT3",
+      "sec": "2334",
+      "name": "株式会社イオレ",
+      "filer": "株式会社ＣＲＹＬ",
+      "ratio": 5.69,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZL2O",
+      "sec": "664A",
+      "name": "株式会社ＴＯＫＩＵＭ",
+      "filer": "ＩＦ　Ｇｒｏｗｔｈ　Ｏｐｐｏｒｔｕｎｉｔｙ　Ｆｕｎｄ　Ｉ，　Ｌ．Ｐ．",
+      "ratio": 5.96,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    }
+  ],
+  "chg": [
+    {
+      "docId": "S100ZKU3",
+      "sec": "4893",
+      "name": "ノイルイミューン・バイオテック株式会社",
+      "filer": "岡三証券株式会社",
+      "ratio": 13.46,
+      "prev_ratio": 16.48,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKJO",
+      "sec": "6810",
+      "name": "マクセル株式会社",
+      "filer": "グランサム、マヨ、ヴァン　オッテルロー　アンド　カンパニー　エルエルシー",
+      "ratio": 12.65,
+      "prev_ratio": 11.6,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL09",
+      "sec": "6976",
+      "name": "太陽誘電株式会社",
+      "filer": "野村證券株式会社",
+      "ratio": 15.68,
+      "prev_ratio": 14.68,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKRL",
+      "sec": "6036",
+      "name": "ＫｅｅＰｅｒ技研株式会社",
+      "filer": "株式会社タニ",
+      "ratio": 20.64,
+      "prev_ratio": 20.56,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZJVH",
+      "sec": "5991",
+      "name": "日本発条株式会社",
+      "filer": "大同特殊鋼株式会社",
+      "ratio": 5.82,
+      "prev_ratio": 10.1,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKYR",
+      "sec": "6036",
+      "name": "ＫｅｅＰｅｒ技研株式会社",
+      "filer": "株式会社タニ",
+      "ratio": 20.64,
+      "prev_ratio": 20.64,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKV0",
+      "sec": "6036",
+      "name": "ＫｅｅＰｅｒ技研株式会社",
+      "filer": "株式会社タニ",
+      "ratio": 28.35,
+      "prev_ratio": 20.64,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZJDT",
+      "sec": "7509",
+      "name": "アイエーグループ株式会社",
+      "filer": "古川　隆太郎",
+      "ratio": 39.07,
+      "prev_ratio": 41.02,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKNA",
+      "sec": "7516",
+      "name": "コーナン商事株式会社",
+      "filer": "疋田耕造",
+      "ratio": 6.63,
+      "prev_ratio": 6.63,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL57",
+      "sec": "1332",
+      "name": "株式会社ニッスイ",
+      "filer": "野村證券株式会社",
+      "ratio": 11.71,
+      "prev_ratio": 10.68,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL00",
+      "sec": "4165",
+      "name": "株式会社プレイド",
+      "filer": "田畑　正吾",
+      "ratio": 7.1,
+      "prev_ratio": 8.2,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL1L",
+      "sec": "215A",
+      "name": "株式会社タイミー",
+      "filer": "ノルウェー銀行",
+      "ratio": 6.53,
+      "prev_ratio": 6.53,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL24",
+      "sec": "4613",
+      "name": "関西ペイント株式会社",
+      "filer": "シルチェスター・インターナショナル・インベスターズ・エルエルピー",
+      "ratio": 5.14,
+      "prev_ratio": 6.2,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKMB",
+      "sec": "6023",
+      "name": "ダイハツインフィニアース株式会社",
+      "filer": "ゼナーアセットマネジメントエルエルピー",
+      "ratio": 6.41,
+      "prev_ratio": 5.06,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZK5H",
+      "sec": "5644",
+      "name": "株式会社メタルアート",
+      "filer": "株式会社ＭＩ２",
+      "ratio": 26.92,
+      "prev_ratio": 26.74,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKPP",
+      "sec": "4933",
+      "name": "株式会社Ｉ－ｎｅ",
+      "filer": "ＷＩＬＬ　ＦＩＥＬＤ　ＣＡＰＩＴＡＬ　ＰＴＥ　ＬＴＤ",
+      "ratio": 1.41,
+      "prev_ratio": 5.1,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKM6",
+      "sec": "3683",
+      "name": "株式会社サイバーリンクス",
+      "filer": "株式会社エフティグループ",
+      "ratio": 7.08,
+      "prev_ratio": 6.06,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL0Q",
+      "sec": "130A",
+      "name": "株式会社Ｖｅｒｉｔａｓ　Ｉｎ　Ｓｉｌｉｃｏ",
+      "filer": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
+      "ratio": 34.27,
+      "prev_ratio": 35.69,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL19",
+      "sec": "4918",
+      "name": "株式会社アイビー化粧品",
+      "filer": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
+      "ratio": 14.86,
+      "prev_ratio": 16.82,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZK4X",
+      "sec": "2286",
+      "name": "林兼産業株式会社",
+      "filer": "有限会社キャピタル・マネジメント",
+      "ratio": 9.41,
+      "prev_ratio": 8.41,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZJSQ",
+      "sec": "6315",
+      "name": "ＴＯＷＡ株式会社",
+      "filer": "エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ）",
+      "ratio": 8.23,
+      "prev_ratio": 7.18,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZITN",
+      "sec": "8070",
+      "name": "東京産業株式会社",
+      "filer": "西華産業株式会社",
+      "ratio": 18.21,
+      "prev_ratio": 17.9,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKIK",
+      "sec": "4616",
+      "name": "川上塗料株式会社",
+      "filer": "株式会社サイブリッジ",
+      "ratio": 17.68,
+      "prev_ratio": 20.24,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL2L",
+      "sec": "6616",
+      "name": "トレックス・セミコンダクター株式会社",
+      "filer": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ　Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
+      "ratio": 7.88,
+      "prev_ratio": 8.94,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL2X",
+      "sec": "6616",
+      "name": "トレックス・セミコンダクター株式会社",
+      "filer": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ　Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
+      "ratio": 7.19,
+      "prev_ratio": 7.88,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL33",
+      "sec": "4577",
+      "name": "ダイト株式会社",
+      "filer": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ　Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
+      "ratio": 12.31,
+      "prev_ratio": 12.13,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL38",
+      "sec": "3921",
+      "name": "株式会社ネオジャパン",
+      "filer": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ　Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
+      "ratio": 5.97,
+      "prev_ratio": 5.07,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100YOML",
+      "sec": "7059",
+      "name": "株式会社コプロ・ホールディングス",
+      "filer": "株式会社リタメコ",
+      "ratio": 55.81,
+      "prev_ratio": 56.43,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL45",
+      "sec": "6820",
+      "name": "アイコム株式会社",
+      "filer": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ　Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
+      "ratio": 5.29,
+      "prev_ratio": 5.01,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKVC",
+      "sec": "6573",
+      "name": "CRAVIA株式会社",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 5.38,
+      "prev_ratio": 7.84,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL5O",
+      "sec": "7725",
+      "name": "株式会社インターアクション",
+      "filer": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ　Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
+      "ratio": 13.34,
+      "prev_ratio": 12.63,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKHQ",
+      "sec": "8570",
+      "name": "イオンフィナンシャルサービス株式会社",
+      "filer": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．",
+      "ratio": 12.83,
+      "prev_ratio": 11.82,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKZ4",
+      "sec": "4165",
+      "name": "株式会社プレイド",
+      "filer": "倉橋　健太",
+      "ratio": 26.55,
+      "prev_ratio": 26.57,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKZJ",
+      "sec": "4165",
+      "name": "株式会社プレイド",
+      "filer": "倉橋　健太",
+      "ratio": 26.55,
+      "prev_ratio": 26.55,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZJOG",
+      "sec": "4661",
+      "name": "株式会社オリエンタルランド",
+      "filer": "京成電鉄株式会社",
+      "ratio": 17.47,
+      "prev_ratio": 19.13,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL8H",
+      "sec": "5866",
+      "name": "ＷｉｚＢｉｚ株式会社",
+      "filer": "新谷　哲",
+      "ratio": 32.38,
+      "prev_ratio": 32.83,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}
