@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 17:35",
+  "updated": "2026-12-03 19:00",
   "items": {
     "1420": {
       "name": "サンヨーホームズ株式会社",
@@ -98,12 +98,10 @@
     "3664": {
       "name": "株式会社WIZE",
       "holder": "Ｅｖｏ　Ｆｕｎｄ",
-      "title": "第三者割当により発行された第39回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-12-01",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589704/",
+      "title": "（開示事項の訂正）「第三者割当により発行された第39回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ」の一部訂正について",
+      "date": "2026-12-03",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261203/140120261203591197/",
       "kai": 39,
-      "unexercised": 250000,
-      "unexercised_shares": 25000000,
       "outstanding": 118488408
     },
     "3667": {
@@ -169,14 +167,14 @@
       "name": "オンコセラピー・サイエンス株式会社",
       "holder": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
       "title": "第三者割当による第38回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-07-01",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20260701/140120260701586039/",
+      "date": "2026-12-03",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261203/140120261203591513/",
       "kai": 38,
-      "exercised": 96000,
-      "exercised_pct": 12.06,
-      "unexercised": 150000,
-      "unexercised_shares": 15000000,
-      "outstanding": 398643700
+      "exercised": 50000,
+      "exercised_pct": 6.28,
+      "unexercised": 100000,
+      "unexercised_shares": 10000000,
+      "outstanding": 408243700
     },
     "4572": {
       "name": "カルナバイオサイエンス株式会社",
@@ -223,9 +221,9 @@
     "4598": {
       "name": "Ｄｅｌｔａ－Ｆｌｙ　Ｐｈａｒｍａ株式会社",
       "holder": "モルガン・スタンレーＭＵＦＧ証券株式会社",
-      "title": "第三者割当により発行された第12回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-12-01",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589831/"
+      "title": "第三者割当により発行された第12回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
+      "date": "2026-12-03",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261203/140120261203591476/"
     },
     "4882": {
       "name": "株式会社ペルセウスプロテオミクス",
@@ -474,16 +472,16 @@
     "281A": {
       "name": "インフォメティス株式会社",
       "holder": "岡三証券株式会社",
-      "title": "第三者割当によるインフォメティス株式会社第10回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-12-01",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588882/",
+      "title": "第三者割当によるインフォメティス株式会社第10回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
+      "date": "2026-12-03",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261203/140120261203591423/",
       "kai": 10,
-      "kofu": 301000,
-      "exercised": 3010,
-      "exercised_pct": 21.5,
-      "unexercised": 8880,
-      "unexercised_shares": 888000,
-      "outstanding": 6198357
+      "kofu": 520000,
+      "exercised": 5200,
+      "exercised_pct": 37.14,
+      "unexercised": 3680,
+      "unexercised_shares": 368000,
+      "outstanding": 6499357
     },
     "290A": {
       "name": "株式会社Synspective",
@@ -1649,6 +1647,31 @@
       "unexercised": 0,
       "unexercised_shares": 0,
       "outstanding": 82680236
+    },
+    "3647": {
+      "name": "株式会社アスリナ",
+      "holder": "みらい再生支援機構合同会社",
+      "title": "第三者割当により発行された第12回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
+      "date": "2026-12-01",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261201/140120261201590070/",
+      "kai": 12,
+      "kofu": 35000,
+      "exercised": 350,
+      "total": 270000,
+      "exercised_pct": 0.1,
+      "unexercised": 269650,
+      "unexercised_shares": 26965000,
+      "outstanding": 22389720
+    },
+    "6993": {
+      "name": "大黒屋ホールディングス株式会社",
+      "holder": "小川　浩平",
+      "title": "第21回新株予約権の行使完了に関するお知らせ",
+      "date": "2026-07-02",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20260702/140120260702586969/",
+      "kai": 21,
+      "per_right": 100,
+      "exercise_price": 29
     }
   }
 }
