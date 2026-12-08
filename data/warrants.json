@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 09:22",
+  "updated": "2026-12-09 05:08",
   "items": {
     "1420": {
       "name": "サンヨーホームズ株式会社",
@@ -193,15 +193,13 @@
       "name": "シンバイオ製薬株式会社",
       "holder": "Ｅｖｏ　Ｆｕｎｄ",
       "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
-      "date": "2026-12-02",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261202/140120261202590778/",
+      "date": "2026-12-08",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593332/",
       "kai": 70,
-      "kofu": 6700000,
-      "exercised": 67000,
+      "exercised": 56500,
       "total": 480000,
-      "exercised_pct": 14.0,
-      "unexercised": 160560,
-      "unexercised_shares": 16056000,
+      "exercised_pct": 11.8,
+      "unexercised": 93560,
       "outstanding": 112192960
     },
     "4591": {
@@ -1692,6 +1690,17 @@
       "title": "自己株式を活用した第三者割当による行使価額修正条項付第１回新株予約権の行使完了及び月間行使状況に関するお知らせ",
       "date": "2025-04-11",
       "pdf": "https://kabutan.jp/disclosures/pdf/20250408/140120250408510868/"
+    },
+    "402A": {
+      "name": "株式会社アクセルスペースホールディングス",
+      "holder": "ＳＭＢＣ日興証券株式会社",
+      "title": "第12回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
+      "date": "2026-12-01",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589826/",
+      "kai": 12,
+      "kofu": 1480000,
+      "unexercised": 150200,
+      "unexercised_shares": 15020000
     }
   }
 }
