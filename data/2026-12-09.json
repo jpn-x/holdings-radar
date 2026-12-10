@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-09",
+  "new": [
+    {
+      "docId": "S100ZMRE",
+      "sec": "9221",
+      "name": "フルハシＥＰＯ株式会社",
+      "filer": "ＴＲＥホールディングス株式会社",
+      "ratio": 9.94,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZMMN",
+      "sec": "436A",
+      "name": "サイバーソリューションズ株式会社",
+      "filer": "株式会社網屋",
+      "ratio": 9.9,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZMUL",
+      "sec": "1383",
+      "name": "ベルグアース株式会社",
+      "filer": "マイルストーン・キャピタル・マネジメント株式会社",
+      "ratio": 19.79,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZMDW",
+      "sec": "5580",
+      "name": "株式会社プロディライト",
+      "filer": "光通信株式会社",
+      "ratio": 5.01,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZMMU",
+      "sec": "4259",
+      "name": "株式会社エクサウィザーズ",
+      "filer": "ＳＢＩインベストメント株式会社",
+      "ratio": 6.49,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    }
+  ],
+  "chg": [
+    {
+      "docId": "S100ZM80",
+      "sec": "281A",
+      "name": "インフォメティス株式会社",
+      "filer": "岡三証券株式会社",
+      "ratio": 6.01,
+      "prev_ratio": 12.51,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMPR",
+      "sec": "5891",
+      "name": "株式会社SAKIGAKEホールディングス",
+      "filer": "藤田　宗",
+      "ratio": 65.66,
+      "prev_ratio": 65.66,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZCVQ",
+      "sec": "5029",
+      "name": "サークレイス株式会社",
+      "filer": "株式会社パソナグループ",
+      "ratio": null,
+      "prev_ratio": 35.12,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMR7",
+      "sec": "5891",
+      "name": "株式会社SAKIGAKEホールディングス",
+      "filer": "藤田　宗",
+      "ratio": 65.66,
+      "prev_ratio": 65.66,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMPC",
+      "sec": "4598",
+      "name": "Delta-Fly Pharma株式会社",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 8.11,
+      "prev_ratio": 10.27,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMTF",
+      "sec": "6086",
+      "name": "三機シンメンテホールディングス株式会社",
+      "filer": "内藤　秀雄",
+      "ratio": 24.93,
+      "prev_ratio": 19.07,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMP5",
+      "sec": "4582",
+      "name": "シンバイオ製薬株式会社",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 34.54,
+      "prev_ratio": 36.05,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM8Q",
+      "sec": "5805",
+      "name": "SWCC株式会社",
+      "filer": "Ｒｏｂｅｃｏ　Ｉｎｓｔｉｔｕｔｉｏｎａｌ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｂ．Ｖ．",
+      "ratio": 5.29,
+      "prev_ratio": 6.86,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKQO",
+      "sec": "4812",
+      "name": "株式会社電通総研",
+      "filer": "株式会社電通グループ",
+      "ratio": 92.83,
+      "prev_ratio": 61.76,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMCR",
+      "sec": "4642",
+      "name": "オリジナル設計株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 16.64,
+      "prev_ratio": 16.64,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMPN",
+      "sec": "4442",
+      "name": "バルテス・ホールディングス株式会社",
+      "filer": "田中　真史",
+      "ratio": 42.91,
+      "prev_ratio": 45.46,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMCV",
+      "sec": "6328",
+      "name": "荏原実業株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 9.02,
+      "prev_ratio": 9.02,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMCX",
+      "sec": "6466",
+      "name": "株式会社ＴＶＥ",
+      "filer": "光通信株式会社",
+      "ratio": 21.79,
+      "prev_ratio": 21.79,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMDD",
+      "sec": "8132",
+      "name": "シナネンホールディングス株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 42.61,
+      "prev_ratio": 42.61,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMV1",
+      "sec": "4442",
+      "name": "バルテス・ホールディングス株式会社",
+      "filer": "田中　真史",
+      "ratio": 42.91,
+      "prev_ratio": 42.91,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMVQ",
+      "sec": "4249",
+      "name": "森六株式会社",
+      "filer": "三井化学株式会社",
+      "ratio": 7.08,
+      "prev_ratio": 8.35,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZL5Z",
+      "sec": "4714",
+      "name": "株式会社　リソー教育グループ",
+      "filer": "学校法人駿河台学園",
+      "ratio": null,
+      "prev_ratio": 6.62,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMQV",
+      "sec": "130A",
+      "name": "株式会社Ｖｅｒｉｔａｓ　Ｉｎ　Ｓｉｌｉｃｏ",
+      "filer": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
+      "ratio": 32.29,
+      "prev_ratio": 34.27,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMKZ",
+      "sec": "2612",
+      "name": "かどや製油株式会社",
+      "filer": "三井物産株式会社",
+      "ratio": 21.48,
+      "prev_ratio": 21.48,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMN3",
+      "sec": "9621",
+      "name": "株式会社建設技術研究所",
+      "filer": "有限会社光パワー",
+      "ratio": 9.87,
+      "prev_ratio": 12.67,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM2R",
+      "sec": "3765",
+      "name": "ガンホー・オンライン・エンターテイメント株式会社",
+      "filer": "ＳＯＮ　Ｆｉｎａｎｃｉａｌ合同会社",
+      "ratio": 22.58,
+      "prev_ratio": 22.58,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM8E",
+      "sec": "7952",
+      "name": "株式会社河合楽器製作所",
+      "filer": "ひびき・パース・アドバイザーズ・エスピーシー",
+      "ratio": 8.26,
+      "prev_ratio": 7.23,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLTQ",
+      "sec": "7047",
+      "name": "ポート株式会社",
+      "filer": "ＷＩＬＬ　ＦＩＥＬＤ　ＣＡＰＩＴＡＬ　ＰＴＥ　ＬＴＤ",
+      "ratio": 8.65,
+      "prev_ratio": 7.72,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM35",
+      "sec": "3765",
+      "name": "ガンホー・オンライン・エンターテイメント株式会社",
+      "filer": "ＳＯＮ　Ｆｉｎａｎｃｉａｌ合同会社",
+      "ratio": null,
+      "prev_ratio": 22.58,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM7G",
+      "sec": "3302",
+      "name": "帝国繊維株式会社",
+      "filer": "ＮＩＰＰＯＮ　ＡＣＴＩＶＥ　ＶＡＬＵＥ　ＦＵＮＤ　ＰＬＣ",
+      "ratio": 12.72,
+      "prev_ratio": 11.71,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMDM",
+      "sec": "173A",
+      "name": "株式会社ハンモック",
+      "filer": "光通信株式会社",
+      "ratio": 14.28,
+      "prev_ratio": 13.21,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMVP",
+      "sec": "7851",
+      "name": "カワセコンピュータサプライ株式会社",
+      "filer": "濵田　栄太郎",
+      "ratio": 11.33,
+      "prev_ratio": 10.18,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLZE",
+      "sec": "3186",
+      "name": "株式会社ネクステージ",
+      "filer": "ティー・ロウ・プライス・ジャパン株式会社",
+      "ratio": 15.96,
+      "prev_ratio": 15.94,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLSX",
+      "sec": "2464",
+      "name": "株式会社ＡｏｂａーＢＢＴ",
+      "filer": "ＧＬＯＢＡＬ　ＭＡＮＡＧＥＭＥＮＴ　ＰＡＲＴＮＥＲＳ　ＬＩＭＩＴＥＤ",
+      "ratio": 7.02,
+      "prev_ratio": 6.01,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLW9",
+      "sec": "4027",
+      "name": "テイカ株式会社",
+      "filer": "株式会社ＤＯＥ５パーセント",
+      "ratio": 6.15,
+      "prev_ratio": 7.47,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMWB",
+      "sec": "4381",
+      "name": "ビープラッツ株式会社",
+      "filer": "株式会社ＳＢＩ証券",
+      "ratio": 9.91,
+      "prev_ratio": 10.03,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLXZ",
+      "sec": "4812",
+      "name": "株式会社電通総研",
+      "filer": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．",
+      "ratio": null,
+      "prev_ratio": 5.0,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMBN",
+      "sec": "9468",
+      "name": "株式会社ＫＡＤＯＫＡＷＡ",
+      "filer": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．",
+      "ratio": 16.28,
+      "prev_ratio": 15.25,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZK4U",
+      "sec": "4828",
+      "name": "ビジネスエンジニアリング株式会社",
+      "filer": "ＴＩＳＩ株式会社",
+      "ratio": 5.0,
+      "prev_ratio": 6.0,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLRN",
+      "sec": "3121",
+      "name": "マーチャント・バンカーズ株式会社",
+      "filer": "アートポートインベスト株式会社",
+      "ratio": 37.13,
+      "prev_ratio": 36.05,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMW0",
+      "sec": "9127",
+      "name": "玉井商船株式会社",
+      "filer": "ＧＬＯＢＡＬ　ＭＡＮＡＧＥＭＥＮＴ　ＰＡＲＴＮＥＲＳ　ＬＩＭＩＴＥＤ",
+      "ratio": 10.39,
+      "prev_ratio": 9.23,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMS9",
+      "sec": "6273",
+      "name": "ＳＭＣ株式会社",
+      "filer": "合同会社髙田インターナショナル",
+      "ratio": 11.33,
+      "prev_ratio": 5.91,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMU2",
+      "sec": "3624",
+      "name": "アクセルマーク株式会社",
+      "filer": "株式会社コンヴァノ",
+      "ratio": 73.61,
+      "prev_ratio": 73.61,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM8K",
+      "sec": "5449",
+      "name": "大阪製鐵株式会社",
+      "filer": "日本製鉄株式会社",
+      "ratio": 39.57,
+      "prev_ratio": 39.57,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-10",
+  "new": [
+    {
+      "docId": "S100ZMSJ",
+      "sec": "3556",
+      "name": "リネットジャパングループ株式会社",
+      "filer": "ＰＣＳ　ＷＩＲＥＬＥＳＳ　ＬＬＣ",
+      "ratio": 23.1,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZKXB",
+      "sec": "673A",
+      "name": "ＮＯＴＡ株式会社",
+      "filer": "トヨタ・インベンション・パートナーズ株式会社",
+      "ratio": 5.03,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    }
+  ],
+  "chg": [
+    {
+      "docId": "S100ZLKH",
+      "sec": "7419",
+      "name": "株式会社ノジマ",
+      "filer": "ティーエヌホールディングス株式会社",
+      "ratio": 10.49,
+      "prev_ratio": 10.49,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLMB",
+      "sec": "7419",
+      "name": "株式会社ノジマ",
+      "filer": "ティーエヌホールディングス株式会社",
+      "ratio": 10.49,
+      "prev_ratio": 10.49,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLME",
+      "sec": "7419",
+      "name": "株式会社ノジマ",
+      "filer": "ティーエヌホールディングス株式会社",
+      "ratio": 10.49,
+      "prev_ratio": 10.49,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKS4",
+      "sec": "7599",
+      "name": "株式会社ＩＤＯＭ",
+      "filer": "株式会社フォワードＴ",
+      "ratio": 31.69,
+      "prev_ratio": 31.69,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMN0",
+      "sec": "8253",
+      "name": "株式会社クレディセゾン",
+      "filer": "株式会社大和証券グループ本社",
+      "ratio": 5.19,
+      "prev_ratio": 6.21,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN0A",
+      "sec": "6526",
+      "name": "株式会社　ソシオネクスト",
+      "filer": "野村證券株式会社",
+      "ratio": 10.22,
+      "prev_ratio": 9.65,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}
