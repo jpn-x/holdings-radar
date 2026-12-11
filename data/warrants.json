@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 10:21",
+  "updated": "2026-12-11 10:14",
   "items": {
     "1420": {
       "name": "サンヨーホームズ株式会社",
@@ -192,14 +192,16 @@
     "4582": {
       "name": "シンバイオ製薬株式会社",
       "holder": "Ｅｖｏ　Ｆｕｎｄ",
-      "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
-      "date": "2026-12-08",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593332/",
+      "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の行使完了及び月間行使状況に関するお知らせ",
+      "date": "2026-12-10",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261210/140120261210594359/",
       "kai": 70,
-      "exercised": 56500,
+      "kofu": 16056000,
+      "exercised": 160560,
       "total": 480000,
-      "exercised_pct": 11.8,
-      "unexercised": 93560,
+      "exercised_pct": 33.5,
+      "unexercised": 0,
+      "unexercised_shares": 0,
       "outstanding": 112192960
     },
     "4591": {
