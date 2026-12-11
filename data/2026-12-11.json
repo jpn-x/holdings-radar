@@ -1,6 +1,17 @@
 {
   "date": "2026-12-11",
-  "new": [],
+  "new": [
+    {
+      "docId": "S100ZN93",
+      "sec": "7674",
+      "name": "株式会社ＮＡＴＴＹ　ＳＷＡＮＫＹホールディングス",
+      "filer": "井石　裕二",
+      "ratio": 28.49,
+      "prev_ratio": 29.14,
+      "direction": "新規",
+      "isNew": true
+    }
+  ],
   "chg": [
     {
       "docId": "S100ZJ5E",
@@ -19,6 +30,96 @@
       "filer": "望月圭一郎",
       "ratio": 15.68,
       "prev_ratio": 15.68,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN4X",
+      "sec": "6224",
+      "name": "株式会社ＪＲＣ",
+      "filer": "濱口　稔",
+      "ratio": 15.49,
+      "prev_ratio": 15.93,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMCT",
+      "sec": "3808",
+      "name": "株式会社オーケーウェブ",
+      "filer": "ａｂｃ株式会社",
+      "ratio": 3.47,
+      "prev_ratio": 11.97,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM89",
+      "sec": "4406",
+      "name": "新日本理化株式会社",
+      "filer": "株式会社ワイエムシィ",
+      "ratio": 8.06,
+      "prev_ratio": 9.11,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMSO",
+      "sec": "9519",
+      "name": "株式会社レノバ",
+      "filer": "木南　陽介",
+      "ratio": 16.17,
+      "prev_ratio": 16.3,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN39",
+      "sec": "5805",
+      "name": "SWCC株式会社",
+      "filer": "Ｒｏｂｅｃｏ　Ｉｎｓｔｉｔｕｔｉｏｎａｌ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｂ．Ｖ．",
+      "ratio": 4.0,
+      "prev_ratio": 5.28,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100Z9SX",
+      "sec": "2924",
+      "name": "イフジ産業株式会社",
+      "filer": "宇高　真一",
+      "ratio": 4.53,
+      "prev_ratio": 5.08,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMO8",
+      "sec": "660A",
+      "name": "株式会社ＲＥＣＥＰＴＩＯＮＩＳＴ",
+      "filer": "大宮　真里子",
+      "ratio": 18.16,
+      "prev_ratio": 18.16,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN1U",
+      "sec": "6592",
+      "name": "マブチモーター株式会社",
+      "filer": "有限会社プルミエ",
+      "ratio": 9.03,
+      "prev_ratio": 10.86,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNBX",
+      "sec": "7162",
+      "name": "アストマックス株式会社",
+      "filer": "ヒューリックプロパティソリューション株式会社",
+      "ratio": null,
+      "prev_ratio": 17.95,
       "direction": "変更",
       "isNew": false
     }
