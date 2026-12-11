@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "new": [],
+  "chg": [
+    {
+      "docId": "S100ZJ5E",
+      "sec": "8742",
+      "name": "株式会社小林洋行",
+      "filer": "細金　千恵子",
+      "ratio": 26.44,
+      "prev_ratio": 25.41,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN2H",
+      "sec": "9612",
+      "name": "株式会社ラックランド",
+      "filer": "望月圭一郎",
+      "ratio": 15.68,
+      "prev_ratio": 15.68,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}
