@@ -10,6 +10,36 @@
       "prev_ratio": 29.14,
       "direction": "新規",
       "isNew": true
+    },
+    {
+      "docId": "S100ZNCR",
+      "sec": "4088",
+      "name": "エア・ウォーター株式会社",
+      "filer": "伊藤忠商事株式会社",
+      "ratio": 6.04,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZN4M",
+      "sec": "4884",
+      "name": "クリングルファーマ株式会社",
+      "filer": "マッコーリー　バンク　リミテッド",
+      "ratio": 21.97,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZNB5",
+      "sec": "9236",
+      "name": "ジャパンＭ＆Ａソリューション株式会社",
+      "filer": "株式会社ＳＢＩ証券",
+      "ratio": 13.29,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
     }
   ],
   "chg": [
@@ -120,6 +150,266 @@
       "filer": "ヒューリックプロパティソリューション株式会社",
       "ratio": null,
       "prev_ratio": 17.95,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNBH",
+      "sec": "4763",
+      "name": "株式会社クリーク・アンド・リバー社",
+      "filer": "井川　幸広",
+      "ratio": 48.3,
+      "prev_ratio": 48.99,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN5W",
+      "sec": "3815",
+      "name": "株式会社メディア工房",
+      "filer": "長沢　一男",
+      "ratio": 54.33,
+      "prev_ratio": 60.95,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMWT",
+      "sec": "7779",
+      "name": "ＣＹＢＥＲＤＹＮＥ株式会社",
+      "filer": "大和ハウス工業株式会社",
+      "ratio": null,
+      "prev_ratio": 12.08,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN4A",
+      "sec": "9341",
+      "name": "株式会社ＧＥＮＯＶＡ",
+      "filer": "株式会社平瀬商店",
+      "ratio": 38.88,
+      "prev_ratio": 38.88,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNFR",
+      "sec": "9341",
+      "name": "株式会社ＧＥＮＯＶＡ",
+      "filer": "株式会社平瀬商店",
+      "ratio": 38.88,
+      "prev_ratio": 38.88,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNAK",
+      "sec": "4777",
+      "name": "株式会社ガーラ",
+      "filer": "菊川　曉",
+      "ratio": 14.15,
+      "prev_ratio": 15.2,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN90",
+      "sec": "6094",
+      "name": "株式会社フリークアウト・ホールディングス",
+      "filer": "伊藤忠商事株式会社",
+      "ratio": 11.3,
+      "prev_ratio": 12.4,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNEY",
+      "sec": "6963",
+      "name": "ローム株式会社",
+      "filer": "野村證券株式会社",
+      "ratio": 9.22,
+      "prev_ratio": 10.22,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMCJ",
+      "sec": "8165",
+      "name": "千趣会",
+      "filer": "東日本旅客鉄道株式会社",
+      "ratio": 8.88,
+      "prev_ratio": 9.89,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNB0",
+      "sec": "5258",
+      "name": "株式会社トランザクション・メディア・ネットワークス",
+      "filer": "木田　裕介",
+      "ratio": 4.66,
+      "prev_ratio": 5.15,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMO2",
+      "sec": "9416",
+      "name": "株式会社ビジョン",
+      "filer": "アセット・バリュー・インベスターズ・リミテッド",
+      "ratio": 6.15,
+      "prev_ratio": 5.13,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN7T",
+      "sec": "418A",
+      "name": "ウリドキ株式会社",
+      "filer": "木暮　康雄",
+      "ratio": 45.16,
+      "prev_ratio": 45.16,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNID",
+      "sec": "141A",
+      "name": "株式会社トライアルホールディングス",
+      "filer": "株式会社Ｈｅｒｏｉｃ　ｉｎｖｅｓｔｍｅｎｔ",
+      "ratio": 60.08,
+      "prev_ratio": 61.55,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN35",
+      "sec": "4088",
+      "name": "エア・ウォーター株式会社",
+      "filer": "株式会社シティインデックスイレブンス",
+      "ratio": null,
+      "prev_ratio": 6.88,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN1W",
+      "sec": "2371",
+      "name": "株式会社カカクコム",
+      "filer": "株式会社デジタルガレージ",
+      "ratio": 38.31,
+      "prev_ratio": 38.31,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZKPD",
+      "sec": "296A",
+      "name": "令和アカウンティング・ホールディングス株式会社",
+      "filer": "須貝　信",
+      "ratio": 21.33,
+      "prev_ratio": 24.34,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNIR",
+      "sec": "436A",
+      "name": "サイバーソリューションズ株式会社",
+      "filer": "林　界宏",
+      "ratio": 43.71,
+      "prev_ratio": 43.71,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM75",
+      "sec": "9279",
+      "name": "株式会社ギフトホールディングス",
+      "filer": "田川　翔",
+      "ratio": 44.82,
+      "prev_ratio": 44.83,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN8G",
+      "sec": "7095",
+      "name": "株式会社Ｍａｃｂｅｅ　Ｐｌａｎｅｔ",
+      "filer": "小嶋　雄介",
+      "ratio": 7.56,
+      "prev_ratio": 8.53,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMXU",
+      "sec": "2459",
+      "name": "アウンコンサルティング株式会社",
+      "filer": "信太　明",
+      "ratio": 16.73,
+      "prev_ratio": 20.27,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN8J",
+      "sec": "4443",
+      "name": "Sansan株式会社",
+      "filer": "いちごアセットマネジメント・インタ－ナショナル・ピ－ティ－イ－・リミテッド",
+      "ratio": 14.75,
+      "prev_ratio": 13.67,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNIG",
+      "sec": "189A",
+      "name": "株式会社D&amp;Mカンパニー",
+      "filer": "株式会社ＣＡＲＰＥ　ＤＩＥＭ",
+      "ratio": 6.04,
+      "prev_ratio": 5.04,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM51",
+      "sec": "4593",
+      "name": "株式会社ヘリオス",
+      "filer": "鍵本　忠尚",
+      "ratio": 29.73,
+      "prev_ratio": 28.19,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN93",
+      "sec": "7674",
+      "name": "株式会社ＮＡＴＴＹ　ＳＷＡＮＫＹホールディングス",
+      "filer": "井石　裕二",
+      "ratio": 28.49,
+      "prev_ratio": 29.14,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZM69",
+      "sec": "4593",
+      "name": "株式会社ヘリオス",
+      "filer": "鍵本　忠尚",
+      "ratio": 29.73,
+      "prev_ratio": 29.73,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZI56",
+      "sec": "2931",
+      "name": "株式会社ユーグレナ",
+      "filer": "出雲　充",
+      "ratio": 9.0,
+      "prev_ratio": 9.2,
       "direction": "変更",
       "isNew": false
     }
