@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "new": [],
+  "chg": [
+    {
+      "docId": "S100ZNAW",
+      "sec": "7409",
+      "name": "ＡｅｒｏＥｄｇｅ株式会社",
+      "filer": "菊地歯車株式会社",
+      "ratio": 13.7,
+      "prev_ratio": 19.42,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNQS",
+      "sec": "5541",
+      "name": "大平洋金属株式会社",
+      "filer": "日本機設株式会社",
+      "ratio": 6.05,
+      "prev_ratio": 5.02,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}

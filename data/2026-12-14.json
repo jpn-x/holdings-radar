@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-14",
+  "new": [
+    {
+      "docId": "S100ZNBR",
+      "sec": "4882",
+      "name": "株式会社ペルセウスプロテオミクス",
+      "filer": "マッコーリー　バンク　リミテッド",
+      "ratio": 19.97,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZNF2",
+      "sec": "4017",
+      "name": "株式会社クリーマ",
+      "filer": "ＳＢＩインベストメント株式会社",
+      "ratio": 5.82,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    }
+  ],
+  "chg": [
+    {
+      "docId": "S100ZMNK",
+      "sec": "8771",
+      "name": "イー・ギャランティ株式会社",
+      "filer": "株式会社ＮＴＴデータグループ",
+      "ratio": 3.55,
+      "prev_ratio": 5.94,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLH",
+      "sec": "6277",
+      "name": "ホソカワミクロン株式会社",
+      "filer": "エイシオン　パートナーズ　リミテッド（Ａｃｉｏｎ　Ｐａｒｔｎｅｒｓ　Ｌｉｍｉｔｅｄ）",
+      "ratio": 8.35,
+      "prev_ratio": 7.34,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMZK",
+      "sec": "7809",
+      "name": "株式会社壽屋",
+      "filer": "清水　一行",
+      "ratio": 6.43,
+      "prev_ratio": 6.43,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNHJ",
+      "sec": "7603",
+      "name": "ジーイエット株式会社",
+      "filer": "トラストアップ株式会社",
+      "ratio": 68.81,
+      "prev_ratio": 57.5,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN18",
+      "sec": "5726",
+      "name": "株式会社大阪チタニウムテクノロジーズ",
+      "filer": "三井住友トラスト・アセットマネジメント株式会社",
+      "ratio": 14.71,
+      "prev_ratio": 13.63,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN52",
+      "sec": "4582",
+      "name": "シンバイオ製薬株式会社",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 32.27,
+      "prev_ratio": 32.77,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN5G",
+      "sec": "7603",
+      "name": "ジーイエット株式会社",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 32.38,
+      "prev_ratio": 8.19,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNNR",
+      "sec": "5029",
+      "name": "サークレイス株式会社",
+      "filer": "ＴＱＵＩＬＡ　ＬＩＭＩＴＥＤ",
+      "ratio": 34.96,
+      "prev_ratio": 33.9,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLP",
+      "sec": "2762",
+      "name": "株式会社SANKO MARKETING FOODS",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 22.87,
+      "prev_ratio": 23.89,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN7X",
+      "sec": "9245",
+      "name": "株式会社リベロ",
+      "filer": "横川　尚佳",
+      "ratio": 23.78,
+      "prev_ratio": 23.8,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNQD",
+      "sec": "5029",
+      "name": "サークレイス株式会社",
+      "filer": "ＴＱＵＩＬＡ　ＬＩＭＩＴＥＤ",
+      "ratio": 31.35,
+      "prev_ratio": 34.96,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLZS",
+      "sec": "3791",
+      "name": "株式会社ＩＧポート",
+      "filer": "石川　光久",
+      "ratio": 19.57,
+      "prev_ratio": 20.34,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNO5",
+      "sec": "4249",
+      "name": "森六株式会社",
+      "filer": "三井化学株式会社",
+      "ratio": 4.69,
+      "prev_ratio": 7.08,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN7Y",
+      "sec": "1762",
+      "name": "株式会社髙松コンストラクショングループ",
+      "filer": "株式会社三孝社",
+      "ratio": 13.79,
+      "prev_ratio": 12.35,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNKC",
+      "sec": "1762",
+      "name": "株式会社髙松コンストラクショングループ",
+      "filer": "髙松　孝之",
+      "ratio": 25.42,
+      "prev_ratio": 25.56,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNKB",
+      "sec": "4563",
+      "name": "アンジェス株式会社",
+      "filer": "グロースパートナーズ株式会社",
+      "ratio": 28.53,
+      "prev_ratio": 29.74,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMEW",
+      "sec": "8070",
+      "name": "東京産業株式会社",
+      "filer": "西華産業株式会社",
+      "ratio": 19.26,
+      "prev_ratio": 18.21,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNS5",
+      "sec": "5029",
+      "name": "サークレイス株式会社",
+      "filer": "ＴＱＵＩＬＡ　ＬＩＭＩＴＥＤ",
+      "ratio": 31.26,
+      "prev_ratio": 31.35,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNDX",
+      "sec": "332A",
+      "name": "ミーク株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 6.04,
+      "prev_ratio": 5.03,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZEML",
+      "sec": "6445",
+      "name": "株式会社ジャノメ",
+      "filer": "ＭＭ　Ｉｎｖｅｓｔｍｅｎｔｓ株式会社",
+      "ratio": 9.34,
+      "prev_ratio": 10.34,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNRB",
+      "sec": "4576",
+      "name": "株式会社デ・ウエスタン・セラピテクス研究所",
+      "filer": "グロース・キャピタル株式会社",
+      "ratio": 35.16,
+      "prev_ratio": 36.26,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNRW",
+      "sec": "155A",
+      "name": "株式会社情報戦略テクノロジー",
+      "filer": "髙井　淳",
+      "ratio": 66.69,
+      "prev_ratio": 66.76,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN6C",
+      "sec": "6278",
+      "name": "ユニオンツール株式会社",
+      "filer": "片山貴雄",
+      "ratio": 34.52,
+      "prev_ratio": 39.19,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNQQ",
+      "sec": "4259",
+      "name": "株式会社エクサウィザーズ",
+      "filer": "ＳＢＩインベストメント株式会社",
+      "ratio": 3.96,
+      "prev_ratio": 6.49,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNTU",
+      "sec": "155A",
+      "name": "株式会社情報戦略テクノロジー",
+      "filer": "髙井　淳",
+      "ratio": 66.69,
+      "prev_ratio": 66.69,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZLVO",
+      "sec": "4428",
+      "name": "株式会社シノプス",
+      "filer": "合同会社南谷ホールディングス",
+      "ratio": 33.87,
+      "prev_ratio": 35.78,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNKX",
+      "sec": "7071",
+      "name": "株式会社アンビスホールディングス",
+      "filer": "柴原　慶一",
+      "ratio": 61.54,
+      "prev_ratio": 61.54,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNL0",
+      "sec": "9327",
+      "name": "株式会社イー･ロジット",
+      "filer": "須田　忠雄",
+      "ratio": 26.56,
+      "prev_ratio": 32.35,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNL3",
+      "sec": "9327",
+      "name": "株式会社イー･ロジット",
+      "filer": "須田　忠雄",
+      "ratio": 32.35,
+      "prev_ratio": 26.56,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNTT",
+      "sec": "5029",
+      "name": "サークレイス株式会社",
+      "filer": "ＴＱＵＩＬＡ　ＬＩＭＩＴＥＤ",
+      "ratio": null,
+      "prev_ratio": 31.26,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}
