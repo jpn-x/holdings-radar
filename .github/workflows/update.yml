@@ -26,7 +26,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily-update-${{ github.event_name }}
+  group: daily-update-${{ github.event_name == 'push' }}
 
 jobs:
   fetch:
@@ -34,7 +34,10 @@ jobs:
     # push イベント以外（手動/スケジュール）のときのみ実行
     if: github.event_name != 'push'
     steps:
+      # 順番待ちのあとでも最新の状態から始める（古い状態からだとcommitが衝突する）
       - uses: actions/checkout@v4
+        with:
+          ref: master
 
       - uses: actions/setup-python@v5
         with:
