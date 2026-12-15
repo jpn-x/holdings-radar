@@ -13,7 +13,7 @@ on:
   schedule:
     # GitHubのcronは負荷で数時間遅延することが多いため、早め＋遅めの2本立て。
     # 早い方(08:00UTC=17:00JST)でまず反映、遅い方(11:00UTC=20:00JST)で当日遅れ提出分を再取得。
-    # 当日ファイルが既にあれば当日を再フェッチして上書きするため、遅れ提出も取りこぼさない。
+    # 半日以上遅れて翌朝に実行されることもあるため、fetch.py は毎回直近5営業日を取り直す。
     - cron: "0 8 * * 1-5"
     - cron: "0 11 * * 1-5"
   workflow_dispatch:
@@ -24,6 +24,9 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-update-${{ github.event_name }}
 
 jobs:
   fetch:
@@ -40,35 +43,6 @@ jobs:
 
       - name: Install dependencies
         run: pip install requests pypdf
-
-      # ①-a 前営業日データが欠損している場合のバックフィル
-      #    GitHub cronが丸1日スキップしても翌日のランで自動回収できる
-      - name: Backfill previous business day if missing
-        if: ${{ github.event.inputs.target_date == '' || github.event.inputs.target_date == null }}
-        env:
-          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
-        run: |
-          python - << 'PYEOF'
-          import os, subprocess
-          from datetime import date, timedelta
-
-          today = date.today()
-          prev = today - timedelta(days=1)
-          while prev.weekday() >= 5:   # 土日はスキップ
-              prev -= timedelta(days=1)
-          if prev == today:            # 今日が月曜の場合は金曜日になる
-              pass
-
-          prev_str = prev.isoformat()
-          data_file = f"data/{prev_str}.json"
-          if not os.path.exists(data_file):
-              print(f"[BACKFILL] {prev_str} のデータが欠損 → 取得します")
-              env = {**os.environ, "TARGET_DATE": prev_str}
-              result = subprocess.run(["python", "scripts/fetch.py"], env=env)
-              print(f"[BACKFILL] 完了 (exit={result.returncode})")
-          else:
-              print(f"[BACKFILL] {prev_str} は存在 → スキップ")
-          PYEOF
 
       # ① 大量保有データ取得（最優先・速い）
       - name: Run fetch

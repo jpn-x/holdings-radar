@@ -65,27 +65,22 @@ def doc_category(doc):
     return "change"
 
 
-def get_date():
+# GitHubの定時実行は半日以上遅れることがあるため、毎回直近の営業日をまとめて取り直す
+LOOKBACK_BUSINESS_DAYS = 5
+
+
+def get_dates():
+    """取得対象の営業日（古い順）。朝7時前は前日までを対象にする。"""
     now = datetime.now(JST)
     d = now.date()
     if now.hour < 7:
         d -= timedelta(days=1)
-    while d.weekday() >= 5:
+    dates = []
+    while len(dates) < LOOKBACK_BUSINESS_DAYS:
+        if d.weekday() < 5:
+            dates.append(d.strftime("%Y-%m-%d"))
         d -= timedelta(days=1)
-    date_str = d.strftime("%Y-%m-%d")
-
-    # 当日ファイルが既に存在する場合、前営業日が欠落していないか確認してバックフィル
-    data_dir = os.path.abspath(DATA_DIR)
-    if os.path.exists(os.path.join(data_dir, f"{date_str}.json")):
-        prev = d - timedelta(days=1)
-        while prev.weekday() >= 5:
-            prev -= timedelta(days=1)
-        prev_str = prev.strftime("%Y-%m-%d")
-        if not os.path.exists(os.path.join(data_dir, f"{prev_str}.json")):
-            print(f"  [backfill] {date_str} exists but {prev_str} is missing → fetching {prev_str}")
-            return prev_str
-
-    return date_str
+    return dates[::-1]
 
 
 def api_get(path, **kwargs):
@@ -890,12 +885,27 @@ def main():
     if "--regen-only" in sys.argv:
         regen_only()
         return
-    date = os.environ.get("TARGET_DATE") or get_date()
-    print(f"[holdings-radar] date={date}")
+    target = os.environ.get("TARGET_DATE")
+    dates = [target] if target else get_dates()
+    print(f"[holdings-radar] dates={', '.join(dates)}")
 
     print("Loading company master...")
     companies = load_companies()
 
+    for date in dates:
+        fetch_day(date, companies)
+
+    # 全日分のデータを読み込んで index.html を生成
+    days = load_all_days()
+    updated_str = datetime.now(JST).strftime("%Y年%m月%d日 %H:%M")
+    out = os.path.join(os.path.dirname(__file__), "..", "index.html")
+    html = generate_html(days, updated_str)
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(html)
+    print(f"Done - index.html generated ({len(days)} days total)")
+
+
+def fetch_day(date, companies):
     print(f"Fetching large-holding docs for {date}...")
     docs = get_docs(date)
     print(f"  {len(docs)} docs found")
@@ -940,15 +950,7 @@ def main():
         save_day(date, new_entries, chg_entries)
     else:
         print(f"  0件のため {date}.json は保存しません")
-
-    # 全日分のデータを読み込んで index.html を生成
-    days = load_all_days()
-    updated_str = datetime.now(JST).strftime("%Y年%m月%d日 %H:%M")
-    out = os.path.join(os.path.dirname(__file__), "..", "index.html")
-    html = generate_html(days, updated_str)
-    with open(out, "w", encoding="utf-8") as f:
-        f.write(html)
-    print(f"Done - index.html generated ({len(new_entries)} new, {len(chg_entries)} changes, {len(days)} days total)")
+    print(f"  {date}: {len(new_entries)} new, {len(chg_entries)} changes")
 
 
 if __name__ == "__main__":
