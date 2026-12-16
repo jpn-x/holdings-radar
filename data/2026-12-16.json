@@ -30,6 +30,66 @@
       "prev_ratio": null,
       "direction": "新規",
       "isNew": true
+    },
+    {
+      "docId": "S100ZN1D",
+      "sec": "4634",
+      "name": "artience株式会社",
+      "filer": "株式会社ストラテジックキャピタル",
+      "ratio": 5.06,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZN23",
+      "sec": "673A",
+      "name": "ＮＯＴＡ株式会社",
+      "filer": "株式会社オープンハウスグループ",
+      "ratio": 9.64,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZLWA",
+      "sec": "673A",
+      "name": "ＮＯＴＡ株式会社",
+      "filer": "濵渦　伸次",
+      "ratio": 29.27,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZLWB",
+      "sec": "673A",
+      "name": "ＮＯＴＡ株式会社",
+      "filer": "江藤　大宗",
+      "ratio": 5.19,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZNVH",
+      "sec": "673A",
+      "name": "ＮＯＴＡ株式会社",
+      "filer": "ＳＢＩインベストメント株式会社",
+      "ratio": 5.03,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZO9D",
+      "sec": "5248",
+      "name": "株式会社テクノロジーズ",
+      "filer": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
+      "ratio": 8.86,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
     }
   ],
   "chg": [
@@ -150,6 +210,306 @@
       "filer": "東野　綾太",
       "ratio": 5.25,
       "prev_ratio": 6.87,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNL6",
+      "sec": "1810",
+      "name": "松井建設株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 7.46,
+      "prev_ratio": 7.46,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO9M",
+      "sec": "9878",
+      "name": "株式会社セキド",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 36.34,
+      "prev_ratio": 36.67,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNL7",
+      "sec": "1878",
+      "name": "大東建託株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 5.87,
+      "prev_ratio": 5.85,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOF4",
+      "sec": "6877",
+      "name": "ＯＢＡＲＡ　ＧＲＯＵＰ株式会社",
+      "filer": "野村證券株式会社",
+      "ratio": 5.67,
+      "prev_ratio": 12.01,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNL8",
+      "sec": "1968",
+      "name": "太平電業株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 18.68,
+      "prev_ratio": 18.22,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLA",
+      "sec": "2814",
+      "name": "佐藤食品工業株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 5.96,
+      "prev_ratio": 5.96,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOBC",
+      "sec": "3611",
+      "name": "株式会社マツオカコーポレーション",
+      "filer": "松岡　典之",
+      "ratio": 28.6,
+      "prev_ratio": 28.6,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLB",
+      "sec": "4301",
+      "name": "株式会社アミューズ",
+      "filer": "光通信株式会社",
+      "ratio": 9.62,
+      "prev_ratio": 9.38,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLC",
+      "sec": "5461",
+      "name": "中部鋼鈑株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 5.9,
+      "prev_ratio": 5.9,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLD",
+      "sec": "6820",
+      "name": "アイコム株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 13.14,
+      "prev_ratio": 13.14,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLE",
+      "sec": "8061",
+      "name": "西華産業株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 16.74,
+      "prev_ratio": 16.6,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLG",
+      "sec": "8876",
+      "name": "株式会社リログループ",
+      "filer": "光通信株式会社",
+      "ratio": 16.08,
+      "prev_ratio": 15.61,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO8X",
+      "sec": "8771",
+      "name": "イー・ギャランティ株式会社",
+      "filer": "伊藤忠商事株式会社",
+      "ratio": 18.87,
+      "prev_ratio": 14.91,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNKH",
+      "sec": "9632",
+      "name": "スバル興業株式会社",
+      "filer": "東宝株式会社",
+      "ratio": 52.05,
+      "prev_ratio": 51.99,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNIM",
+      "sec": "2438",
+      "name": "株式会社アスカネット",
+      "filer": "福田　幸雄",
+      "ratio": 4.44,
+      "prev_ratio": 9.06,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN4B",
+      "sec": "8585",
+      "name": "株式会社オリエントコーポレーション",
+      "filer": "株式会社ストラテジックキャピタル",
+      "ratio": 12.8,
+      "prev_ratio": 12.8,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOFU",
+      "sec": "6199",
+      "name": "株式会社セラク",
+      "filer": "宮崎　浩美",
+      "ratio": 7.87,
+      "prev_ratio": 8.03,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLI",
+      "sec": "9687",
+      "name": "株式会社ＫＳＫ",
+      "filer": "光通信株式会社",
+      "ratio": 15.5,
+      "prev_ratio": 15.5,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO6B",
+      "sec": "6822",
+      "name": "大井電気株式会社",
+      "filer": "有限会社キャピタル・マネジメント",
+      "ratio": 12.48,
+      "prev_ratio": 11.4,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLJ",
+      "sec": "4979",
+      "name": "ＯＡＴアグリオ株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 11.02,
+      "prev_ratio": 10.01,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOGB",
+      "sec": "6616",
+      "name": "トレックス・セミコンダクター株式会社",
+      "filer": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ　Ｃａｐｉｔａｌ，Ｌ．Ｐ．）",
+      "ratio": 4.93,
+      "prev_ratio": 6.03,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNOG",
+      "sec": "4025",
+      "name": "多木化学株式会社",
+      "filer": "アセット・バリュー・インベスターズ・リミテッド",
+      "ratio": 7.1,
+      "prev_ratio": 6.08,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNQ8",
+      "sec": "8011",
+      "name": "株式会社三陽商会",
+      "filer": "アセット・バリュー・インベスターズ・リミテッド",
+      "ratio": 8.77,
+      "prev_ratio": 7.74,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZMBD",
+      "sec": "4371",
+      "name": "株式会社コアコンセプト・テクノロジー",
+      "filer": "株式会社シグマクシス・ホールディングス",
+      "ratio": 16.81,
+      "prev_ratio": 15.79,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO0E",
+      "sec": "2871",
+      "name": "株式会社ニチレイ",
+      "filer": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．",
+      "ratio": 9.41,
+      "prev_ratio": 8.38,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNLK",
+      "sec": "8051",
+      "name": "株式会社山善",
+      "filer": "光通信株式会社",
+      "ratio": 10.88,
+      "prev_ratio": 11.74,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNU3",
+      "sec": "4813",
+      "name": "株式会社ＡＣＣＥＳＳ",
+      "filer": "古川　良太",
+      "ratio": 10.0,
+      "prev_ratio": 10.0,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNJO",
+      "sec": "4170",
+      "name": "株式会社Kaizen Platform",
+      "filer": "株式会社ＥＰＡＲＫ",
+      "ratio": 7.22,
+      "prev_ratio": 6.2,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO1D",
+      "sec": "5721",
+      "name": "エスクリプトエナジー株式会社",
+      "filer": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
+      "ratio": 30.65,
+      "prev_ratio": 30.65,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO1U",
+      "sec": "5721",
+      "name": "エスクリプトエナジー株式会社",
+      "filer": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
+      "ratio": 28.07,
+      "prev_ratio": 29.66,
       "direction": "変更",
       "isNew": false
     }

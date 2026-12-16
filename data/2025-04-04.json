@@ -408,7 +408,7 @@
       "sec": "3666",
       "name": "株式会社テクノスジャパン",
       "filer": "東海東京証券株式会社",
-      "ratio": null,
+      "ratio": 0.0,
       "prev_ratio": 7.59,
       "direction": "変更",
       "isNew": false
@@ -428,7 +428,7 @@
       "sec": "6131",
       "name": "浜井産業株式会社",
       "filer": "東海東京証券株式会社",
-      "ratio": null,
+      "ratio": 0.0,
       "prev_ratio": 7.93,
       "direction": "変更",
       "isNew": false
@@ -1378,7 +1378,7 @@
       "sec": "6131",
       "name": "浜井産業株式会社",
       "filer": "明治安田生命保険相互会社",
-      "ratio": null,
+      "ratio": 0.0,
       "prev_ratio": 7.1,
       "direction": "変更",
       "isNew": false

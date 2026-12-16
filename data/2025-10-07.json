@@ -458,7 +458,7 @@
       "sec": "5070",
       "name": "（株）ドラフト",
       "filer": "みずほ証券株式会社",
-      "ratio": null,
+      "ratio": 0.0,
       "prev_ratio": 6.09,
       "direction": "変更",
       "isNew": false
@@ -478,7 +478,7 @@
       "sec": "3136",
       "name": "（株）エコノス",
       "filer": "みずほ証券株式会社",
-      "ratio": null,
+      "ratio": 0.0,
       "prev_ratio": 5.65,
       "direction": "変更",
       "isNew": false
@@ -828,7 +828,7 @@
       "sec": "3905",
       "name": "データセクション株式会社",
       "filer": "日本生命保険相互会社",
-      "ratio": null,
+      "ratio": 0.0,
       "prev_ratio": 6.69,
       "direction": "変更",
       "isNew": false
@@ -1088,7 +1088,7 @@
       "sec": "3143",
       "name": "オーウイル株式会社",
       "filer": "株式会社ＳＢＩ証券",
-      "ratio": null,
+      "ratio": 0.0,
       "prev_ratio": 5.98,
       "direction": "変更",
       "isNew": false
@@ -1168,7 +1168,7 @@
       "sec": "6028",
       "name": "テクノプロ・ホールディングス株式会社",
       "filer": "オービス・インベストメント・マネジメント・リミテッド",
-      "ratio": null,
+      "ratio": 0.0,
       "prev_ratio": 8.62,
       "direction": "変更",
       "isNew": false
