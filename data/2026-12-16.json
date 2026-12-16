@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-16",
+  "new": [
+    {
+      "docId": "S100ZNXE",
+      "sec": "4896",
+      "name": "株式会社ケイファーマ",
+      "filer": "アルフレッサホールディングス株式会社",
+      "ratio": 17.02,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZNIW",
+      "sec": "673A",
+      "name": "ＮＯＴＡ株式会社",
+      "filer": "株式会社セコイア",
+      "ratio": 7.2,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    }
+  ],
+  "chg": [
+    {
+      "docId": "S100ZNVO",
+      "sec": "7368",
+      "name": "表示灯株式会社",
+      "filer": "株式会社ケシオン",
+      "ratio": 6.2,
+      "prev_ratio": 5.03,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNK2",
+      "sec": "4847",
+      "name": "株式会社インテリジェント ウェイブ",
+      "filer": "大日本印刷株式会社",
+      "ratio": 50.61,
+      "prev_ratio": 50.61,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNWW",
+      "sec": "7501",
+      "name": "株式会社ティムコ",
+      "filer": "株式会社ＨＫＫ　ＨＯＬＤＩＮＧＳ",
+      "ratio": 6.48,
+      "prev_ratio": 6.48,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNJE",
+      "sec": "441A",
+      "name": "ＮＥ株式会社",
+      "filer": "アイキュー・イーキュー・ファンド・マネジメント（シンガポール）プライベート・リミテッド",
+      "ratio": 0.9,
+      "prev_ratio": 6.02,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZN6E",
+      "sec": "7097",
+      "name": "株式会社さくらさくプラス",
+      "filer": "中山　隆志",
+      "ratio": 24.34,
+      "prev_ratio": 24.62,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOB3",
+      "sec": "6031",
+      "name": "ZETA株式会社",
+      "filer": "株式会社レッドポイント",
+      "ratio": 7.46,
+      "prev_ratio": 7.46,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO8U",
+      "sec": "7614",
+      "name": "株式会社オーエムツーネットワーク",
+      "filer": "小田切　基浩",
+      "ratio": 5.45,
+      "prev_ratio": 7.08,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO8L",
+      "sec": "8105",
+      "name": "Bitcoin Japan株式会社",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 43.36,
+      "prev_ratio": 47.74,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOAM",
+      "sec": "6189",
+      "name": "株式会社グローバルキッズＣＯＭＰＡＮＹ",
+      "filer": "中正　雄一",
+      "ratio": 47.0,
+      "prev_ratio": 47.0,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}
