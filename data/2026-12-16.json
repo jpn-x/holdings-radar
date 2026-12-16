@@ -90,6 +90,16 @@
       "prev_ratio": null,
       "direction": "新規",
       "isNew": true
+    },
+    {
+      "docId": "S100ZOID",
+      "sec": "7997",
+      "name": "株式会社くろがね工作所",
+      "filer": "有限会社戸田商店",
+      "ratio": 5.07,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
     }
   ],
   "chg": [
@@ -510,6 +520,16 @@
       "filer": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
       "ratio": 28.07,
       "prev_ratio": 29.66,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOGM",
+      "sec": "6558",
+      "name": "クックビズ株式会社",
+      "filer": "山本　新九郎",
+      "ratio": 13.75,
+      "prev_ratio": 12.31,
       "direction": "変更",
       "isNew": false
     }
