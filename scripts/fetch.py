@@ -130,7 +130,7 @@ def parse_desc(desc):
     m = re.search(r'(\d{1,3}\.?\d*)\s*%', desc)
     if m:
         val = float(m.group(1))
-        if 0 < val <= 100:
+        if 0 <= val <= 100:  # 0%（全部手放した）も正しい値
             ratio = val
     if "増加" in desc:
         direction = "増加"
@@ -222,7 +222,7 @@ def xbrl_parse(doc_id):
                             v = float(raw.replace(",", ""))
                         except ValueError:
                             continue
-                        if 0 < v <= 100:
+                        if 0 <= v <= 100:
                             vals.append(v)
                     if vals:
                         break  # 最初に見つかったタクソノミで確定
@@ -930,14 +930,14 @@ def fetch_day(date, companies):
                 e["sec"] = xcode  # 発行会社のコード（XBRLが正）
             if not e["name"] and xname:
                 e["name"] = xname
-            if e["ratio"] is None and xratio:
+            if e["ratio"] is None and xratio is not None:
                 e["ratio"] = xratio
             if e.get("prev_ratio") is None and xprev is not None:
                 e["prev_ratio"] = xprev
             time.sleep(0.3)
 
         tag = "NEW" if e["isNew"] else "CHG"
-        ratio_disp = f"{e['ratio']:.2f}%" if e["ratio"] else "N/A"
+        ratio_disp = f"{e['ratio']:.2f}%" if e["ratio"] is not None else "N/A"
         print(f"  [{i+1}/{len(docs)}] [{tag}] {e['sec'] or '----':6} {(e['name'] or '?')[:18]:18} | {e['filer'][:22]:22} | {ratio_disp}")
 
         if e["isNew"]:

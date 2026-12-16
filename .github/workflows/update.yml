@@ -21,6 +21,10 @@ on:
       target_date:
         description: "対象日 (YYYY-MM-DD) — 空欄で直近営業日"
         required: false
+      refill_ratio:
+        description: "保有割合が空欄の過去データを取り直す"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -46,6 +50,13 @@ jobs:
 
       - name: Install dependencies
         run: pip install requests pypdf
+
+      # 手動のときだけ: 空欄の保有割合を取り直す（このあとの取得でindex.htmlも作り直される）
+      - name: Refill empty ratios
+        if: github.event.inputs.refill_ratio == 'true'
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: python scripts/refill_ratio.py
 
       # ① 大量保有データ取得（最優先・速い）
       - name: Run fetch
