@@ -532,6 +532,26 @@
       "prev_ratio": 12.31,
       "direction": "変更",
       "isNew": false
+    },
+    {
+      "docId": "S100ZOIM",
+      "sec": "6062",
+      "name": "株式会社チャーム・ケア・コーポレーション",
+      "filer": "下村　隆彦",
+      "ratio": 16.33,
+      "prev_ratio": 16.33,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNL5",
+      "sec": "3695",
+      "name": "GMOプロダクトプラットフォーム株式会社",
+      "filer": "ＧＭＯインターネットグループ株式会社",
+      "ratio": 61.07,
+      "prev_ratio": 61.88,
+      "direction": "変更",
+      "isNew": false
     }
   ]
 }
