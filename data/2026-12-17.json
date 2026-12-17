@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-17",
+  "new": [
+    {
+      "docId": "S100ZODX",
+      "sec": "5721",
+      "name": "エスクリプトエナジー株式会社",
+      "filer": "三崎優太",
+      "ratio": 6.36,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZL40",
+      "sec": "3313",
+      "name": "株式会社海帆",
+      "filer": "Ｓｅａｃａｓｔｌｅ　Ｓｉｎｇａｐｏｒｅ　Ｐｔｅ．Ｌｔｄ",
+      "ratio": 34.51,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZOKU",
+      "sec": "6522",
+      "name": "株式会社アスタリスク",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 5.16,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZOKX",
+      "sec": "5840",
+      "name": "株式会社日本総険",
+      "filer": "葛石　智",
+      "ratio": 36.63,
+      "prev_ratio": 37.59,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZOL3",
+      "sec": "5840",
+      "name": "株式会社日本総険",
+      "filer": "葛石　晋三",
+      "ratio": 14.86,
+      "prev_ratio": 15.19,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZOLK",
+      "sec": "5840",
+      "name": "株式会社日本総険",
+      "filer": "葛石　真士",
+      "ratio": 14.86,
+      "prev_ratio": 15.19,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZOO4",
+      "sec": "3922",
+      "name": "株式会社ＰＲ　ＴＩＭＥＳ",
+      "filer": "Ｆｉｒｓｔ　Ｐａｃｉｆｉｃ　Ａｄｖｉｓｏｒｓ，　ＬＰ",
+      "ratio": 5.04,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZOAL",
+      "sec": "3133",
+      "name": "株式会社海帆",
+      "filer": "株式会社イメージワン",
+      "ratio": 6.56,
+      "prev_ratio": 0.0,
+      "direction": "新規",
+      "isNew": true
+    }
+  ],
+  "chg": [
+    {
+      "docId": "S100ZNJX",
+      "sec": "8771",
+      "name": "イー・ギャランティ株式会社",
+      "filer": "江藤　公則",
+      "ratio": 12.68,
+      "prev_ratio": 11.85,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNKA",
+      "sec": "1420",
+      "name": "サンヨーホームズ株式会社",
+      "filer": "オリックス株式会社",
+      "ratio": 4.43,
+      "prev_ratio": 5.43,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOM7",
+      "sec": "7615",
+      "name": "株式会社京都きもの友禅ホールディングス",
+      "filer": "ＣＡＮＴＯＲ　ＦＩＴＺＧＥＲＡＬＤ　ＥＵＲＯＰＥ",
+      "ratio": 0.0,
+      "prev_ratio": 12.71,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOKI",
+      "sec": "550A",
+      "name": "株式会社ソフトテックス",
+      "filer": "株式会社くすりの窓口",
+      "ratio": 8.46,
+      "prev_ratio": 7.32,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOA1",
+      "sec": "4436",
+      "name": "株式会社ミンカブ・ジ・インフォノイド",
+      "filer": "瓜生　憲",
+      "ratio": 0.0,
+      "prev_ratio": 10.59,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO6L",
+      "sec": "9245",
+      "name": "株式会社リベロ",
+      "filer": "横川　尚佳",
+      "ratio": 23.78,
+      "prev_ratio": 23.78,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZON6",
+      "sec": "6522",
+      "name": "株式会社アスタリスク",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 6.2,
+      "prev_ratio": 5.16,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOIP",
+      "sec": "669A",
+      "name": "Ｍ＆Ａロイヤルアドバイザリー株式会社",
+      "filer": "株式会社ＡＣＮグループ",
+      "ratio": 6.49,
+      "prev_ratio": 5.17,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOKW",
+      "sec": "7603",
+      "name": "ジーイエット株式会社",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 31.09,
+      "prev_ratio": 32.38,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNV1",
+      "sec": "9519",
+      "name": "株式会社レノバ",
+      "filer": "住友林業株式会社",
+      "ratio": 0.0,
+      "prev_ratio": 10.11,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOPG",
+      "sec": "2667",
+      "name": "株式会社イメージワン",
+      "filer": "ａｂｃ株式会社",
+      "ratio": 5.89,
+      "prev_ratio": 9.95,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOOO",
+      "sec": "6522",
+      "name": "株式会社アスタリスク",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 7.4,
+      "prev_ratio": 6.2,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZONI",
+      "sec": "4887",
+      "name": "サワイグループホールディングス株式会社",
+      "filer": "シルチェスター・インターナショナル・インベスターズ・エルエルピー",
+      "ratio": 9.96,
+      "prev_ratio": 8.94,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO1W",
+      "sec": "5930",
+      "name": "文化シヤッター株式会社",
+      "filer": "伊藤忠商事株式会社",
+      "ratio": 20.6,
+      "prev_ratio": 18.97,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNC1",
+      "sec": "6932",
+      "name": "株式会社遠藤照明",
+      "filer": "株式会社ストラテジックキャピタル",
+      "ratio": 9.76,
+      "prev_ratio": 8.65,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOND",
+      "sec": "4088",
+      "name": "エア・ウォーター株式会社",
+      "filer": "伊藤忠商事株式会社",
+      "ratio": 6.04,
+      "prev_ratio": 6.04,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOAO",
+      "sec": "3175",
+      "name": "株式会社エー・ピーホールディングス",
+      "filer": "りそなキャピタル株式会社",
+      "ratio": 9.69,
+      "prev_ratio": 9.97,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZONG",
+      "sec": "2338",
+      "name": "クオンタムソリューションズ株式会社",
+      "filer": "ハイツ・キャピタル・マネジメント・インク",
+      "ratio": 39.84,
+      "prev_ratio": 38.82,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOIK",
+      "sec": "4884",
+      "name": "クリングルファーマ株式会社",
+      "filer": "マッコーリー　バンク　リミテッド",
+      "ratio": 21.0,
+      "prev_ratio": 21.97,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOS3",
+      "sec": "7354",
+      "name": "株式会社ダイレクトマーケティングミックス",
+      "filer": "ＷＩＬＬ　ＦＩＥＬＤ　ＣＡＰＩＴＡＬ　ＰＴＥ　ＬＴＤ",
+      "ratio": 11.53,
+      "prev_ratio": 10.49,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNQB",
+      "sec": "5033",
+      "name": "株式会社ヌーラボ",
+      "filer": "光通信株式会社",
+      "ratio": 14.24,
+      "prev_ratio": 13.21,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNQI",
+      "sec": "9790",
+      "name": "福井コンピュータホールディングス株式会社",
+      "filer": "光通信株式会社",
+      "ratio": 16.36,
+      "prev_ratio": 15.34,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO8E",
+      "sec": "6770",
+      "name": "アルプスアルパイン株式会社",
+      "filer": "株式会社エスグラントコーポレーション",
+      "ratio": 12.28,
+      "prev_ratio": 11.22,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNF1",
+      "sec": "2978",
+      "name": "株式会社ツクルバ",
+      "filer": "村上浩輝",
+      "ratio": 27.96,
+      "prev_ratio": 27.94,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO80",
+      "sec": "6176",
+      "name": "株式会社ブランジスタ",
+      "filer": "ＳＢＩＮＭ合同会社",
+      "ratio": 11.03,
+      "prev_ratio": 10.0,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOU1",
+      "sec": "3297",
+      "name": "株式会社東武住販",
+      "filer": "株式会社カチタス",
+      "ratio": 99.89,
+      "prev_ratio": 90.05,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZOU4",
+      "sec": "6993",
+      "name": "大黒屋ホールディングス株式会社",
+      "filer": "合同会社広大",
+      "ratio": 65.38,
+      "prev_ratio": 65.38,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZO9H",
+      "sec": "3182",
+      "name": "オイシックス株式会社",
+      "filer": "グランサム、マヨ、ヴァン　オッテルロー　アンド　カンパニー　エルエルシー",
+      "ratio": 12.61,
+      "prev_ratio": 10.48,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}
