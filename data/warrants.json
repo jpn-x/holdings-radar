@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 05:18",
+  "updated": "2026-12-17 17:09",
   "items": {
     "1420": {
       "name": "サンヨーホームズ株式会社",
@@ -694,15 +694,17 @@
     "4594": {
       "name": "ブライトパス・バイオ株式会社",
       "holder": "Ｅｖｏ　Ｆｕｎｄ",
-      "title": "第三者割当による第21回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-12-01",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589609/",
+      "title": "第三者割当による第21回新株予約権（行使価額修正条項付）の 大量行使に関するお知らせ",
+      "date": "2026-12-17",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261217/140120261217598649/",
       "kai": 21,
-      "exercised": 26224,
-      "exercised_pct": 7.6,
-      "unexercised": 302531,
-      "unexercised_shares": 30253100,
-      "outstanding": 140515800
+      "kofu": 3469900,
+      "exercised": 34699,
+      "total": 345000,
+      "exercised_pct": 10.1,
+      "unexercised": 267832,
+      "unexercised_shares": 26783200,
+      "outstanding": 143138200
     },
     "4840": {
       "name": "株式会社トライアイズ",
@@ -1170,16 +1172,15 @@
     "4596": {
       "name": "窪田製薬ホールディングス株式会社",
       "holder": "Ｅｖｏ　Ｆｕｎｄ",
-      "title": "第三者割当により発行された第41回新株予約権（行使価額修正条項付）の 月間行使状況に関するお知らせ",
-      "date": "2026-12-01",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261130/140120261130589224/",
+      "title": "第三者割当により発行された第41回新株予約権（行使価額修正条項付）の 大量行使に関するお知らせ",
+      "date": "2026-12-17",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261217/140120261217598615/",
       "kai": 41,
-      "kofu": 2770000,
-      "exercised": 27700,
+      "exercised": 27600,
       "total": 200000,
-      "exercised_pct": 13.85,
-      "unexercised": 172300,
-      "unexercised_shares": 17230000,
+      "exercised_pct": 13.8,
+      "unexercised": 144700,
+      "unexercised_shares": 14470000,
       "outstanding": 162144288
     },
     "5337": {
