@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 17:09",
+  "updated": "2026-12-17 20:08",
   "items": {
     "1420": {
       "name": "サンヨーホームズ株式会社",
@@ -227,18 +227,16 @@
     },
     "4882": {
       "name": "株式会社ペルセウスプロテオミクス",
-      "holder": "株式会社ＳＢＩ証券",
-      "title": "行使価額修正条項付新株予約権の大量行使、行使完了及び月間行使状況に関するお知らせ",
-      "date": "2026-06-25",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20260625/140120260625579824/",
-      "kai": 29,
-      "kofu": 1429900,
-      "exercised": 10399,
-      "total": 36800,
-      "exercised_pct": 28.26,
-      "unexercised": 0,
-      "unexercised_shares": 0,
-      "outstanding": 16999600
+      "holder": "マッコーリー　バンク　リミテッド",
+      "title": "行使価額修正条項付新株予約権の大量行使に関するお知らせ",
+      "date": "2026-12-17",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261217/140120261217598603/",
+      "kai": 31,
+      "exercised": 10001,
+      "total": 46000,
+      "exercised_pct": 21.74,
+      "unexercised": 35999,
+      "outstanding": 18429500
     },
     "4884": {
       "name": "クリングルファーマ株式会社",
@@ -669,16 +667,16 @@
     "4576": {
       "name": "株式会社デ・ウエスタン・セラピテクス研究所",
       "holder": "株式会社ＳＢＩ証券",
-      "title": "第14回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-12-01",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261126/140120261126586859/",
+      "title": "第14回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
+      "date": "2026-12-17",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261217/140120261217598704/",
       "kai": 14,
-      "kofu": 5554000,
-      "exercised": 55540,
-      "exercised_pct": 14.24,
-      "unexercised": 323607,
-      "unexercised_shares": 32360700,
-      "outstanding": 58684712
+      "kofu": 5751500,
+      "exercised": 57515,
+      "exercised_pct": 14.75,
+      "unexercised": 266092,
+      "unexercised_shares": 26609200,
+      "outstanding": 64238712
     },
     "4583": {
       "name": "株式会社カイオム・バイオサイエンス",
