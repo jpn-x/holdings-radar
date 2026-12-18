@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 02:12",
+  "updated": "2026-12-18 17:11",
   "items": {
     "1420": {
       "name": "サンヨーホームズ株式会社",
@@ -407,16 +407,17 @@
     "190A": {
       "name": "Ｃｈｏｒｄｉａ　Ｔｈｅｒａｐｅｕｔｉｃｓ株式会社",
       "holder": "ＳＢＩインベストメント株式会社",
-      "title": "第12回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
-      "date": "2026-12-01",
-      "pdf": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589576/",
+      "title": "第三者割当により発行された第12回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
+      "date": "2026-12-18",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20261218/140120261218599494/",
       "kai": 12,
-      "kofu": 200000,
-      "exercised": 2000,
-      "exercised_pct": 1.09,
+      "kofu": 2600000,
+      "exercised": 26000,
+      "total": 184220,
+      "exercised_pct": 14.1,
       "unexercised": 169220,
       "unexercised_shares": 16922000,
-      "outstanding": 78558400
+      "outstanding": 78758400
     },
     "2164": {
       "name": "株式会社地域新聞社",
