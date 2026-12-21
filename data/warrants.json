@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 01:45",
+  "updated": "2026-12-21 17:13",
   "items": {
     "1420": {
       "name": "サンヨーホームズ株式会社",
@@ -1703,6 +1703,20 @@
       "kofu": 1480000,
       "unexercised": 150200,
       "unexercised_shares": 15020000
+    },
+    "3484": {
+      "name": "株式会社イノベーションホールディングス",
+      "holder": "東海東京証券株式会社",
+      "title": "自己株式を活用した第三者割当による第３回新株予約権（行使価額修正条項及び停止要請条項付）の月間行使状況に関するお知らせ",
+      "date": "2026-04-01",
+      "pdf": "https://kabutan.jp/disclosures/pdf/20260401/140120260401595595/",
+      "kai": 3,
+      "kofu": 27400,
+      "exercised": 274,
+      "exercised_pct": 3.04,
+      "unexercised": 8632,
+      "unexercised_shares": 863200,
+      "outstanding": 17674400
     }
   }
 }
