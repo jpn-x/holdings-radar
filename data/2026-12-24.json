@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-24",
+  "new": [
+    {
+      "docId": "S100ZQCJ",
+      "sec": "672A",
+      "name": "株式会社Ｇｉｎｚａ",
+      "filer": "池田　馨",
+      "ratio": 96.01,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZPJK",
+      "sec": "",
+      "name": "株式会社ＩＧホールディングス",
+      "filer": "矢花　達也",
+      "ratio": 7.32,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZQFO",
+      "sec": "8165",
+      "name": "株式会社千趣会",
+      "filer": "野村證券株式会社",
+      "ratio": 11.3,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZP9F",
+      "sec": "8894",
+      "name": "株式会社ＲＥＶＯＬＵＴＩＯＮ",
+      "filer": "林　和人",
+      "ratio": 28.78,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZQIB",
+      "sec": "710A",
+      "name": "株式会社ＧＲＯＷＴＨ　ＶＥＲＳＥ",
+      "filer": "株式会社ミダスキャピタル",
+      "ratio": 46.52,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZQIQ",
+      "sec": "710A",
+      "name": "株式会社ＧＲＯＷＴＨ　ＶＥＲＳＥ",
+      "filer": "吉村英毅",
+      "ratio": 40.08,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZP88",
+      "sec": "8103",
+      "name": "明和産業株式会社",
+      "filer": "株式会社ＭＩ２",
+      "ratio": 6.23,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZP29",
+      "sec": "4095",
+      "name": "日本パーカライジング株式会社",
+      "filer": "株式会社ストラテジックキャピタル",
+      "ratio": 5.03,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZQFH",
+      "sec": "4967",
+      "name": "小林製薬株式会社",
+      "filer": "株式会社ＮＳＳＫ－Ｑ１",
+      "ratio": 27.29,
+      "prev_ratio": 10.94,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZQHX",
+      "sec": "4967",
+      "name": "小林製薬株式会社",
+      "filer": "井植　由佳子",
+      "ratio": 11.99,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZNUS",
+      "sec": "206A",
+      "name": "株式会社PRISM BioLab",
+      "filer": "グロース・キャピタル株式会社",
+      "ratio": 22.1,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZQKC",
+      "sec": "688A",
+      "name": "株式会社コネクティ",
+      "filer": "日本成長投資アライアンス株式会社",
+      "ratio": 19.32,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZQHV",
+      "sec": "677A",
+      "name": "ＦＯＬＩＯホールディングス株式会社",
+      "filer": "ＳＢＩＦＳ合同会社",
+      "ratio": 64.0,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZQIC",
+      "sec": "710A",
+      "name": "株式会社ＧＲＯＷＴＨ　ＶＥＲＳＥ",
+      "filer": "黒川　隆介",
+      "ratio": 6.44,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    },
+    {
+      "docId": "S100ZN8D",
+      "sec": "249A",
+      "name": "株式会社ヒューマンアジャスト",
+      "filer": "根岸　靖",
+      "ratio": 87.66,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
+    }
+  ],
+  "chg": [
+    {
+      "docId": "S100ZQDB",
+      "sec": "319A",
+      "name": "株式会社技術承継機構",
+      "filer": "藤井　陽介",
+      "ratio": 5.77,
+      "prev_ratio": 5.77,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPZN",
+      "sec": "4249",
+      "name": "森六株式会社",
+      "filer": "森　茂",
+      "ratio": 6.71,
+      "prev_ratio": 6.28,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPGE",
+      "sec": "3350",
+      "name": "株式会社メタプラネット",
+      "filer": "キャピタル・リサーチ・アンド・マネージメント・カンパニー",
+      "ratio": 9.82,
+      "prev_ratio": 10.9,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPZS",
+      "sec": "1941",
+      "name": "株式会社中電工",
+      "filer": "中国電力株式会社",
+      "ratio": 26.82,
+      "prev_ratio": 37.66,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQ95",
+      "sec": "4596",
+      "name": "窪田製薬ホールディングス株式会社",
+      "filer": "Ｅｖｏ　Ｆｕｎｄ",
+      "ratio": 9.23,
+      "prev_ratio": 10.05,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQFY",
+      "sec": "9475",
+      "name": "株式会社昭文社ホールディングス",
+      "filer": "黒田　茂夫",
+      "ratio": 90.1,
+      "prev_ratio": 29.2,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZNJF",
+      "sec": "6161",
+      "name": "株式会社エスティック",
+      "filer": "弘鈴興産株式会社",
+      "ratio": 21.18,
+      "prev_ratio": 21.18,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPC0",
+      "sec": "6254",
+      "name": "野村マイクロ・サイエンス株式会社",
+      "filer": "北興化学工業株式会社",
+      "ratio": 10.1,
+      "prev_ratio": 11.17,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZP9E",
+      "sec": "4960",
+      "name": "ケミプロ化成株式会社",
+      "filer": "Ｓｕｄｉａｎ　Ｉｎｖｅｓｔｍｅｎｔ　Ｃｏ．　Ｌｉｍｉｔｅｄ",
+      "ratio": 21.86,
+      "prev_ratio": 20.86,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100Z52Y",
+      "sec": "5071",
+      "name": "株式会社ヴィス",
+      "filer": "中村　勇人",
+      "ratio": 58.29,
+      "prev_ratio": 64.22,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQ39",
+      "sec": "4847",
+      "name": "株式会社インテリジェント　ウェイブ",
+      "filer": "安達　一彦",
+      "ratio": 4.96,
+      "prev_ratio": 8.02,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQGI",
+      "sec": "2371",
+      "name": "株式会社カカクコム",
+      "filer": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ．",
+      "ratio": 19.52,
+      "prev_ratio": 19.52,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPHB",
+      "sec": "1766",
+      "name": "東建コーポレーション株式会社",
+      "filer": "株式会社東名商事",
+      "ratio": 27.52,
+      "prev_ratio": 27.52,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQH1",
+      "sec": "4967",
+      "name": "小林製薬株式会社",
+      "filer": "小林　一雅",
+      "ratio": 7.28,
+      "prev_ratio": 7.28,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQ6N",
+      "sec": "9163",
+      "name": "株式会社ナレルグループ",
+      "filer": "ＷＩＬＬ　ＦＩＥＬＤ　ＣＡＰＩＴＡＬ　ＰＴＥ　ＬＴＤ",
+      "ratio": 2.14,
+      "prev_ratio": 6.2,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPRF",
+      "sec": "4318",
+      "name": "株式会社クイック",
+      "filer": "アセット・バリュー・インベスターズ・リミテッド",
+      "ratio": 5.71,
+      "prev_ratio": 5.02,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZP2V",
+      "sec": "407A",
+      "name": "株式会社ＵＮＩＣＯＮホールディングス",
+      "filer": "エンデバー・ユナイテッド株式会社",
+      "ratio": 10.08,
+      "prev_ratio": 14.02,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQL7",
+      "sec": "4967",
+      "name": "小林製薬株式会社",
+      "filer": "小林　一雅",
+      "ratio": 7.54,
+      "prev_ratio": 7.28,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQLB",
+      "sec": "4967",
+      "name": "小林製薬株式会社",
+      "filer": "小林　一雅",
+      "ratio": 31.15,
+      "prev_ratio": 10.94,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPVT",
+      "sec": "3826",
+      "name": "株式会社システムインテグレータ",
+      "filer": "光通信株式会社",
+      "ratio": 6.02,
+      "prev_ratio": 5.02,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQ68",
+      "sec": "4576",
+      "name": "株式会社デ・ウエスタン・セラピテクス研究所",
+      "filer": "グロース・キャピタル株式会社",
+      "ratio": 31.26,
+      "prev_ratio": 34.12,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQ2O",
+      "sec": "5983",
+      "name": "イワブチ株式会社",
+      "filer": "ＳＥＮＪＩＮ　ＣＡＰＩＴＡＬ　ＰＴＹ　ＬＴＤ",
+      "ratio": 11.69,
+      "prev_ratio": 10.81,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPTT",
+      "sec": "3138",
+      "name": "株式会社富士山マガジンサービス",
+      "filer": "西野　伸一郎",
+      "ratio": 31.33,
+      "prev_ratio": 32.71,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQIE",
+      "sec": "4572",
+      "name": "カルナバイオサイエンス株式会社",
+      "filer": "ＣＡＮＴＯＲ　ＦＩＴＺＧＥＲＡＬＤ　ＥＵＲＯＰＥ",
+      "ratio": 24.91,
+      "prev_ratio": 26.8,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPEM",
+      "sec": "6391",
+      "name": "株式会社加地テック",
+      "filer": "株式会社三井Ｅ＆Ｓ",
+      "ratio": 88.16,
+      "prev_ratio": 49.16,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZPTC",
+      "sec": "3138",
+      "name": "株式会社富士山マガジンサービス",
+      "filer": "神谷　アントニオ",
+      "ratio": 10.67,
+      "prev_ratio": 12.07,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQLQ",
+      "sec": "5721",
+      "name": "エスクリプトエナジー株式会社",
+      "filer": "三崎優太",
+      "ratio": 6.28,
+      "prev_ratio": 6.36,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQLS",
+      "sec": "5721",
+      "name": "エスクリプトエナジー株式会社",
+      "filer": "三崎優太",
+      "ratio": 6.28,
+      "prev_ratio": 6.28,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZP1Q",
+      "sec": "4462",
+      "name": "石原ケミカル株式会社",
+      "filer": "シンプレクス・アセット・マネジメント株式会社",
+      "ratio": 2.75,
+      "prev_ratio": 10.68,
+      "direction": "変更",
+      "isNew": false
+    }
+  ]
+}
