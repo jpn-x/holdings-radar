@@ -150,6 +150,16 @@
       "prev_ratio": null,
       "direction": "新規",
       "isNew": true
+    },
+    {
+      "docId": "S100ZPKU",
+      "sec": "9603",
+      "name": "株式会社エイチ・アイ・エス",
+      "filer": "米山　実香",
+      "ratio": 16.16,
+      "prev_ratio": null,
+      "direction": "新規",
+      "isNew": true
     }
   ],
   "chg": [
@@ -940,6 +950,16 @@
       "filer": "澤田　秀雄",
       "ratio": 25.71,
       "prev_ratio": 29.47,
+      "direction": "変更",
+      "isNew": false
+    },
+    {
+      "docId": "S100ZQWF",
+      "sec": "5946",
+      "name": "株式会社長府製作所",
+      "filer": "長府物産株式会社",
+      "ratio": 34.65,
+      "prev_ratio": 12.42,
       "direction": "変更",
       "isNew": false
     }
